@@ -1,0 +1,8 @@
+{
+  "versionCode": 14,
+  "versionName": "2.3.0",
+  "publishedAt": "2026-12-14",
+  "changelog": "1. 纯净化转型与开源归档：彻底移除内容过滤放行、敏感工具强开、取消脱敏、安全指令补丁与自动重试功能\n2. 完整保留并强化纯效率能力：三层按需场景路由（当前提问/短追问延续/可选兜底）与 0 命中观测日志\n3. 新增场景冲突检测、路由试测、单 .md / 批量 .zip 自由导入导出及 origin: user 升级防覆盖保护\n4. 修复内置 Skill 文件首行 frontmatter 顺序，补充首次打开重要安全变更与合规须知弹窗\n5. 已适配 Eta Flat v4.5.0-coexist（versionCode 2026121401）",
+  "downloadUrl": "https://github.com/ZhengNan-dev/flat-purge-open/releases/latest",
+  "passcode": ""
+}

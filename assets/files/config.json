@@ -1,0 +1,9 @@
+{
+  "inject": true,
+  "killReasoning": false,
+  "modelOverride": false,
+  "entryLongPress": true,
+  "safety": false,
+  "sceneMode": "auto",
+  "autoCheckUpdate": true
+}

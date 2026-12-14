@@ -1,0 +1,19 @@
+# 敏感签名与本地配置文件（严禁提交）
+keystore/
+keystore.properties
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+# 构建输出与临时文件
+build/
+dist/
+*.apk
+*.ap_
+*.dex
+*.class
+*.idsig
+*.log
+.DS_Store
+Thumbs.db

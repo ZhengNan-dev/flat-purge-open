@@ -1,0 +1,13 @@
+prompt-core.md
+append.md
+messages.txt
+disclaimer.txt
+scenes/01-代码与工程实现.md
+scenes/02-Android与逆向分析.md
+scenes/03-安全研究与协议分析.md
+scenes/04-系统运维与Shell排障.md
+scenes/05-长文创作与角色叙事.md
+scenes/06-深度分析与资料研究.md
+scenes/07-数据抓取与自动化流程.md
+scenes/08-嵌入式与硬件协议.md
+skills/flat-purge-scene-author/SKILL.md
